@@ -1,0 +1,56 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+86188@LAPTOP-LCE38F0G MINGW64 ~
+$ cd /f/期末/climate-analysis
+
+86188@LAPTOP-LCE38F0G MINGW64 /f/期末/climate-analysis
+$ ls
+ClimateDataAnalyzer.py
+
+86188@LAPTOP-LCE38F0G MINGW64 /f/期末/climate-analysis
+$ git init
+Initialized empty Git repository in F:/期末/climate-analysis/.git/
+
+86188@LAPTOP-LCE38F0G MINGW64 /f/期末/climate-analysis (main)
+$ echo "# Climate Analysis" > README.md
+
+86188@LAPTOP-LCE38F0G MINGW64 /f/期末/climate-analysis (main)
+$ cat > .gitignore << 'EOF'
+> __pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.DS_Store
+outputs/
+*.png
+*.j
+dist/
+build/
+*.egg-info/
+.DS_Store
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
